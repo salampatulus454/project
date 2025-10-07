@@ -1,0 +1,151 @@
+body {
+    padding: 0px;
+    margin: 0px;
+}
+
+img {
+    /* max-width: 300px; */
+}
+
+.nav-bar {
+    background-color: white;
+    height: 106px;
+}
+
+.logo {
+    width: auto;
+    height: 70px;
+}
+
+.content-nav-bar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    max-width: 1024px;
+    margin: 0px auto;
+}
+
+.nav-bar-menu{
+    display: flex;
+    list-style: none;
+}
+
+.nav-bar-menu li {
+    margin: 0px 15px;
+}
+
+.nav-bar-menu li a {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-bar-menu li a:hover{
+    color: grey;
+}
+
+.bahasa {
+    margin-right: 0px !important;
+}
+
+.btn {
+    background-color: #D9D9D9;
+    padding: 4px 10px;
+    border-color: #D9D9D9;
+}
+
+.container {
+    max-width: 1024px;
+    background-color: #53A1A1;
+    margin: 0px auto;
+}
+
+.container-2 {
+    max-width: 1024px;
+    background-color: white;
+    margin: 0px auto;
+}
+
+.container-3 {
+    max-width: 1024px;
+    background-color: gold;
+    margin: 0px auto;
+    display: flex;
+}
+
+.container-6 p {
+    margin: auto;
+}
+
+.container-4 {
+    max-width: 1024px;
+    background-color: yellow;
+    margin: 0px auto;
+}
+
+.isi {
+    background-color: white;
+}
+
+.isi-content {
+    display: flex;
+    max-width: 1024px;
+    margin: 0px auto;
+    justify-content: space-between;
+}
+
+.isi-1 {
+    width: 20%;
+    margin-right: 10px;
+}
+
+.isi-3 {
+    width: 20%;
+    margin-left: 10px;
+}
+
+.container-5 {
+    max-width: 1024px;
+    background-color: black;
+    margin: 0px auto;
+    color: white;
+}
+
+.container-6 {
+    max-width: 1024px;
+    background-color: orange;
+    margin: 0px auto;
+}
+
+.footer {
+    background-color: black;
+    height: 504px;
+}
+
+.footer-content {
+    max-width: 1024px;
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-content li a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-content li a:hover{
+    color: grey;
+}
+
+.instrument-serif-regular {
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .instrument-serif-regular-italic {
+    font-family: "Instrument Serif", serif;
+    font-weight: 400;
+    font-style: italic;
+  }
+  
